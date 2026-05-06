@@ -1,0 +1,7 @@
+node_modules
+.env
+.env.local
+dist
+.DS_Store
+66.md
+AI Real Estate Sales Agent.md
